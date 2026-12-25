@@ -42,7 +42,7 @@ Group all `actions/*-artifact` actions into one PullRequest, since they need to 
 
 #### Automerge DEV Dependencies
 
-Automerge all `devDependencies` updates.
+Automerge all `devDependencies` (npm) and `require-dev` (Composer) updates, including major and `0.x` updates.
 
 #### Automerge Minor and Patch Updates
 
