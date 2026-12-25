@@ -4,7 +4,7 @@
   "description": "Default config for all jop-software related projects",
   "automergeType": "branch",
   "packageRules": [
-    { "matchDepTypes": ["devDependencies"], "automerge": true },
+    { "matchDepTypes": ["devDependencies", "require-dev"], "automerge": true },
     {
       "matchUpdateTypes": ["minor", "patch"],
       "matchCurrentVersion": "!/^v?0/",
