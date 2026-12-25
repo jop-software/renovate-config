@@ -1,5 +1,9 @@
 # Changelog
 
+## Version 1.1.3 (25-12-2026)
+
+- Exclude `v`-prefixed `0.x` versions from automerge
+
 ## Version 1.1.2 (04-06-2026)
 
 - Fix Github release creation
