@@ -46,7 +46,7 @@ Automerge all `devDependencies` updates.
 
 #### Automerge Minor and Patch Updates
 
-Automerge all minor and patch updates.
+Automerge all minor and patch updates, except for packages currently on a `0.x` version (with or without a `v` prefix).
 
 #### Grafana Loki
 
