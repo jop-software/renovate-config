@@ -3,6 +3,7 @@
 ## Version 1.1.3 (25-12-2026)
 
 - Exclude `v`-prefixed `0.x` versions from automerge
+- Automerge Composer dev dependencies (`require-dev`)
 
 ## Version 1.1.2 (04-06-2026)
 
